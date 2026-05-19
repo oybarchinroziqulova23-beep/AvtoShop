@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Yoqimli Atir",
+    "price": 150000,
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80",
+    "category": "Parfyumeriya",
+    "description": "Frantsuzcha uslubda tayyorlangan, uzoq saqlanadigan atir suvi.",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Teri sumka",
+    "price": 450000,
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80",
+    "category": "Aksessuarlar",
+    "description": "Tabiiy charm materialdan qo'lda tikilgan zamonaviy sumka.",
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Qo'l kremi",
+    "price": 45000,
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80",
+    "category": "Kosmetika",
+    "description": "Yumshatuvchi va namlovchi qo'l uchun premium krem.",
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Sharf",
+    "price": 120000,
+    "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=400&q=80",
+    "category": "Kiyim",
+    "description": "Ipak va paxta aralashmasidan to'qilgan nozik sharf.",
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "name": "Aromali sham",
+    "price": 85000,
+    "image": "https://images.unsplash.com/photo-1603905490836-eef50c1ed0db?w=400&q=80",
+    "category": "Uy bezagi",
+    "description": "Lavanda va vanil hidli, 40 soat yonadigan sham.",
+    "inStock": false
+  },
+  {
+    "id": 6,
+    "name": "Soat",
+    "price": 890000,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80",
+    "category": "Aksessuarlar",
+    "description": "Minimal dizayndagi, suv o'tkazmaydigan zamonaviy soat.",
+    "inStock": true
+  }
+]
