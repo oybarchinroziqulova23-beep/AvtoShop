@@ -1,56 +1,92 @@
 [
   {
     "id": 1,
-    "name": "Yoqimli Atir",
-    "price": 150000,
-    "image": "https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80",
-    "category": "Parfyumeriya",
-    "description": "Frantsuzcha uslubda tayyorlangan, uzoq saqlanadigan atir suvi.",
+    "name": "Bosch Moy Filtri",
+    "category": "Motor",
+    "description": "Yuqori sifatli moy filtri. Motorni himoya qiladi va uzoq xizmat qiladi.",
+    "price": 85000,
+    "image": "https://images.unsplash.com/photo-1613214149922-f1809c99b414?q=80&w=1200&auto=format&fit=crop",
     "inStock": true
   },
   {
     "id": 2,
-    "name": "Teri sumka",
-    "price": 450000,
-    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80",
-    "category": "Aksessuarlar",
-    "description": "Tabiiy charm materialdan qo'lda tikilgan zamonaviy sumka.",
+    "name": "Castrol Motor Moyi 5W-40",
+    "category": "Motor",
+    "description": "Premium sintetik motor moyi. Barcha mavsum uchun mos.",
+    "price": 320000,
+    "image": "https://images.unsplash.com/photo-1625047509248-ec889cbff17f?q=80&w=1200&auto=format&fit=crop",
     "inStock": true
   },
   {
     "id": 3,
-    "name": "Qo'l kremi",
-    "price": 45000,
-    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80",
-    "category": "Kosmetika",
-    "description": "Yumshatuvchi va namlovchi qo'l uchun premium krem.",
+    "name": "Sport Disk R18",
+    "category": "Disk va Shina",
+    "description": "Yengil qotishmali sport disklar. Zamonaviy va mustahkam dizayn.",
+    "price": 1450000,
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop",
     "inStock": true
   },
   {
     "id": 4,
-    "name": "Sharf",
-    "price": 120000,
-    "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=400&q=80",
-    "category": "Kiyim",
-    "description": "Ipak va paxta aralashmasidan to'qilgan nozik sharf.",
-    "inStock": true
-  },
-  {
-    "id": 5,
-    "name": "Aromali sham",
-    "price": 85000,
-    "image": "https://images.unsplash.com/photo-1603905490836-eef50c1ed0db?w=400&q=80",
-    "category": "Uy bezagi",
-    "description": "Lavanda va vanil hidli, 40 soat yonadigan sham.",
+    "name": "Michelin Shina",
+    "category": "Disk va Shina",
+    "description": "Yuqori tutashuv va xavfsizlikni ta’minlovchi sifatli shina.",
+    "price": 980000,
+    "image": "https://images.unsplash.com/photo-1486496572940-2bb2341fdbdf?q=80&w=1200&auto=format&fit=crop",
     "inStock": false
   },
   {
+    "id": 5,
+    "name": "LED Faralar",
+    "category": "Elektronika",
+    "description": "Kuchli yorug‘lik beruvchi energiya tejamkor LED faralar.",
+    "price": 450000,
+    "image": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?q=80&w=1200&auto=format&fit=crop",
+    "inStock": true
+  },
+  {
     "id": 6,
-    "name": "Soat",
-    "price": 890000,
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80",
-    "category": "Aksessuarlar",
-    "description": "Minimal dizayndagi, suv o'tkazmaydigan zamonaviy soat.",
+    "name": "Android Multimedia",
+    "category": "Elektronika",
+    "description": "Sensorli ekran, Bluetooth va navigatsiyaga ega multimedia tizimi.",
+    "price": 2100000,
+    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1200&auto=format&fit=crop",
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "name": "Premium O‘rindiq G‘ilofi",
+    "category": "Salon",
+    "description": "Qulay va zamonaviy salon uchun sifatli o‘rindiq qoplamasi.",
+    "price": 390000,
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1200&auto=format&fit=crop",
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "name": "Rul Qoplamasi",
+    "category": "Salon",
+    "description": "Charm uslubidagi yumshoq rul qoplamasi.",
+    "price": 95000,
+    "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1200&auto=format&fit=crop",
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "name": "Orqa Spoiler",
+    "category": "Tashqi",
+    "description": "Avtomobilga sport ko‘rinishi beruvchi spoiler.",
+    "price": 670000,
+    "image": "https://images.unsplash.com/photo-1494905998402-395d579af36f?q=80&w=1200&auto=format&fit=crop",
+    "inStock": false
+  },
+  {
+    "id": 10,
+    "name": "Xrom Radiator Panjarasi",
+    "category": "Tashqi",
+    "description": "Avtomobil old qismi uchun zamonaviy xrom panjara.",
+    "price": 540000,
+    "image": "https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=1200&auto=format&fit=crop",
     "inStock": true
   }
 ]
