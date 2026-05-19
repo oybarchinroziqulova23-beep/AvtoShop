@@ -4,7 +4,7 @@
 // =============================================
 
 // 1. @BotFather dan olingan bot token
-const TELEGRAM_BOT_TOKEN = "8705386334:AAFr7df0b2oWexktQ9cXjzTooFXCapFqfoA";
+const TELEGRAM_BOT_TOKEN = "8705386334:AAGSV6dmRv69fkjf2bUa7oUE01-6rXXRkYY";
 
 // 2. Adminning Telegram chat ID
 //    @userinfobot ga /start yuboring va ID ni ko'ring
