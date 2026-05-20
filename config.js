@@ -8,7 +8,7 @@ const TELEGRAM_BOT_TOKEN = "8705386334:AAGSV6dmRv69fkjf2bUa7oUE01-6rXXRkYY";
 
 // 2. Adminning Telegram chat ID
 //    @userinfobot ga /start yuboring va ID ni ko'ring
-const TELEGRAM_CHAT_ID = "6493393280";
+const TELEGRAM_CHAT_ID = "5984686096";
 
 // =============================================
 //   QANDAY QILISH:
